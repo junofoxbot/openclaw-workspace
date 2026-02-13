@@ -1,0 +1,22 @@
+# Secrets
+cookies.txt
+auth-profiles.json
+.env
+
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Build artifacts
+*.pyc
+*.ogg
+*.mp3
+*.png
+
+# Large/temp files
+todo-next-supabase/
+skills/skillguard/test-fixtures/
+
+# Clawhub locks
+.clawhub/lock.json
